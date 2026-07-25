@@ -1,4 +1,4 @@
-# 🎓 School-In-A-Box
+# 🎓 Student Learning
 
 An AI-powered digital learning platform built to enhance the educational experience for students, teachers, and administrators. The platform combines AI-assisted learning, study material management, quizzes, attendance tracking, and analytics in a modern web application.
 
