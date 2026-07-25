@@ -6,7 +6,7 @@ An AI-powered digital learning platform built to enhance the educational experie
 
 ## 📌 Overview
 
-School-In-A-Box is a full-stack Learning Management System (LMS) designed for educational institutions. It provides secure role-based access for Students, Teachers, and Administrators while integrating AI-powered learning tools to improve study efficiency.
+Student Learning is a full-stack Learning Management System (LMS) designed for educational institutions. It provides secure role-based access for Students, Teachers, and Administrators while integrating AI-powered learning tools to improve study efficiency.
 
 The platform enables students to upload study materials, interact with an AI tutor, take quizzes, track learning progress, and receive personalized recommendations. Teachers can upload learning resources, manage quizzes, monitor attendance, and analyze student performance.
 
