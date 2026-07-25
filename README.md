@@ -338,9 +338,9 @@ Database
 
 # Author
 
-**Nandavarapu Sameer Basha**
+**T.Sai dhanushka**
 
-B.Tech Computer Science and Engineering (IoT)
+B.Tech Computer Science and Engineering (CC)
 
 SRM Institute of Science and Technology
 
